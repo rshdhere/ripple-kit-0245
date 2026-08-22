@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ripple-kit-0245",
-  description: "make me a chess app using nextjs",
+  title: "Ripple Chess",
+  description: "Play chess online — vs computer or local two-player",
 };
 
 export default function RootLayout({
